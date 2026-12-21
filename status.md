@@ -1,14 +1,14 @@
 # Silver bot accuracy
 
-Updated: 2026-12-21 09:16 UTC
+Updated: 2026-12-21 19:09 UTC
 
 | Signals | Accuracy | Scored |
 |---|---|---|
-| UT Bot (all signals) | 35.5% | 2594 |
-| UT Bot + ML approved | 36.1% | 474 |
+| UT Bot (all signals) | 35.2% | 2627 |
+| UT Bot + ML approved | 36.1% | 476 |
 | ML early signals (last 100) | - | 0 |
 
-ML training samples: 36593 (starts judging at 300)
+ML training samples: 36918 (starts judging at 300)
 
 Early signals: PRACTICE (tracked only, no alerts). Goes live after 100 scored early signals with a 50%+ hit rate that is at least 2x the normal rate.
 
